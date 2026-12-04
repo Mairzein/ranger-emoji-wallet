@@ -1,8 +1,6 @@
-// One Emoji for Your Wallet Today — Entry 5 ALL-IN (RANGER.CO / Welly, Divisi Growth)
+// One Emoji for Your Wallet Today — Entry 1 (RANGER.CO / Welly, Divisi Growth)
 // Kandidat terkunci dari micro-strategi Ain + mock duel Welly:
-// growth/Welly_Kandidat_Emoji_Roast_21.20.md, Entry 5 All-in.
-// Mock duel tidak membuktikan jaring laba-laba menang telak, jadi All-in
-// tetap wajah meleleh per aturan Ain. Submit TERAKHIR sebelum 21:20 WIB.
+// growth/Welly_Kandidat_Emoji_Roast_21.20.md, Entry 1.
 // Program menulis tepat SATU emoji ke /output/entry.txt (BUKAN stdout).
 // Gate make.fun: UTF-8, 1-280 karakter, bukan spasi saja; judge: persis 1 emoji.
 // Di luar container grader, MAKEFUN_OUTPUT_DIR menggantikan /output:
@@ -11,7 +9,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/** Emoji Entry 5 ALL-IN yang terkunci — jangan diubah tanpa kunci ulang Fadan/Ain. */
+/** Emoji Entry 1 yang terkunci — jangan diubah tanpa kunci ulang Fadan/Ain. */
 const ENTRY_EMOJI = "🫠";
 
 /** Direktori output grader; env hanya untuk uji lokal di luar container. */
